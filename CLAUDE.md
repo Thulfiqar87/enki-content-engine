@@ -13,8 +13,9 @@ Each account is fully isolated: separate brand identity, separate Canva Brand Ki
 2. Consult the `graphic-designer` and `content-creator` skills for static pieces; add `media-specialist` if motion/video is needed
 3. Generate the static design in Canva using that account's Brand Kit
 4. If motion is required, animate via Higgsfield
-5. Export to `accounts/<account>/outputs/static/` or `/motion/`
-6. Commit with message: `<account>: <short description> (<date>)`
+5. Run the `brand-qa` skill against the account's `brand.md` before exporting — this is a mandatory last step, not optional
+6. Export to `accounts/<account>/outputs/static/` or `/motion/`
+7. Commit with message: `<account>: <short description> (<date>)`
 
 ## Naming convention
 `outputs/<static|motion>/<account>/<YYYY-MM-DD>-<platform>-<slug>.<ext>`
